@@ -1,0 +1,23 @@
+Hi devx team,
+
+Thanks again for the first conversation. Here is my take-home submission for A1, Document Intelligence.
+
+Repository: https://github.com/Riandra4trend/document-intelligence
+One-page customer summary: attached (also in the repo as CUSTOMER_SUMMARY.md)
+
+The README covers setup in five commands, the architecture, the main decisions and trade-offs, known limitations and what I would do with another week. The evaluation write-up, including the failures, is in docs/EVALUATION.md.
+
+A quick summary:
+- Every answer cites its page and quotes its source, and the quotes, numbers and arithmetic are checked against the PDF by code before the answer is shown.
+- Charts, the infographic, the network diagram and the scanned tariff page are read by a vision model and cross-checked with local OCR.
+- On my 20-question eval set, run three times, it answered all 15 answerable questions correctly and handled all 5 should-not-answer questions without inventing anything. I wrote the set myself, so I see that as a first check rather than proof; what still fails is written up in the repo.
+- About 4 seconds and 2 US cents per question.
+
+For the demo, a new PDF goes in with one command (uv run docintel ingest <file>), with no code changes.
+
+The repository is private. Could you send me the GitHub usernames of the reviewers? I will add them as collaborators straight away.
+
+Looking forward to the demo.
+
+Best regards,
+Riandra Diva
